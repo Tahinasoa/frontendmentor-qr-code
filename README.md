@@ -2,9 +2,10 @@
 
 This is my solution to the [Frontend Mentor QR code component challenge](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H). The page displays a QR code card centered on the page and adapts to different screen sizes.
 
-## Live Site
+## Links
 
-[View the live site](https://tah-qrcode.netlify.app)
+- [Live site](https://tah-qrcode.netlify.app)
+- [Source code on GitHub](https://github.com/Tahinasoa/frontendmentor-qr-code)
 
 ## Screenshots
 
